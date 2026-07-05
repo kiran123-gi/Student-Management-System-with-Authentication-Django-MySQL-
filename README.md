@@ -41,7 +41,7 @@ Users must register and log in to access the system, ensuring secure data handli
 1. Clone the repository:
 
 ```id="y1h7zq"
-git clone https://github.com/kiran123-gi/student_managemt_system.git
+git clone https://github.com/kiran123-gi/Student-Management-System-with-Authentication-Django-MySQL-.git
 ```
 
 2. Navigate to project folder:
